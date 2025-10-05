@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-slate-800 antialiased;
+}
+
+/* Instagram-like gradient utility */
+.bg-instagram-gradient {
+  background: linear-gradient(90deg, var(--tw-gradient-stops));
+}
